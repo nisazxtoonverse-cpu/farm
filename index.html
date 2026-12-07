@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="si">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SMART FARMER - නවීන තාක්ෂණයෙන් හෙට දවසේ ගොවිතැනට</title>
+    <meta name="description" content="SMART FARMER - ශ්‍රී ලංකාවේ කෘෂිකර්මාන්තයේ නව පෙරළියක්. නවීන තාක්ෂණය, කෘත්‍රිම බුද්ධිය සහ ස්මාර්ට් ගොවිතැන් විසඳුම්." />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Sinhala:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+        width: 100%;
+        height: 100%;
+        font-family: 'Noto Sans Sinhala', sans-serif;
+      }
+      html.light,
+      html.light body {
+        background-color: #ffffff !important;
+        color: #000000;
+      }
+    </style>
+    <script>
+      (function () {
+        document.documentElement.classList.remove("dark");
+        document.documentElement.classList.add("light");
+        document.documentElement.setAttribute("data-theme", "light");
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
